@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="/src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[url(/backg.jpg)] bg-cover">
+    <div
+        class="p-[20px] w-fit flex flex-col gap-[40px] items-center rounded-[10px] mx-auto my-[150px] shadow-card bg-card">
+        <h1 class="font-bold text-4xl ">Currency Converter</h1>
+        <form class="flex flex-col justify-center items-center gap-[20px]" id="form">
+            <div class="flex flex-col items-center justify-center gap-[10px]" id="input">
+                <div class="flex  justify-center items-center gap-[20px]">
+                    <div class="flex flex-col justify-between items-start gap-[5px]">
+                        <label for="amount">Amount</label>
+                        <input class="border-black border-[1.5px] px-[5px] h-[30px] w-[200px] rounded-[5px]"
+                            type="number" id="amount" name="Amount" min="1">
+                    </div>
+                    <div class="flex flex-col justify-between items-start gap-[5px]">
+                        <label for="result">Result</label>
+                        <output class="border-black border-[1.5px] px-[5px] h-[30px] w-[200px] rounded-[5px]"
+                            name="result" for="amount" id="output">00</output>
+                    </div>
+                </div>
+            </div>
+            <div class="flex  justify-between items-center w-[100%] " id="dropDown">
+                <div class="flex flex-col justify-between items-center gap-[5px]">
+                    <label for="from">From:</label>
+                    <img src="https://flagsapi.com/IN/flat/64.png" id="fromImage">
+                    <select name="from_cur" id="from">
+                        <option value="INR">INR</option>
+                        <!-- <option value="USD">USD</option>
+                        <option value="EUR">EUR</option> -->
+                    </select>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+                <div class="flex flex-col justify-between items-center gap-[5px]">
+                    <label for="To">To:</label>
+                    <img src="https://flagsapi.com/US/flat/64.png">
+                    <select name="to_cur" id="to">
+                        <option value="USD">USD</option>
+                    </select>
+                </div>
+            </div>
+            <button
+                class="border-[1px] border-black w-[80px] h-[30px] rounded-[5px] bg-blue-400 hover:border-none hover:bg-blue-900 hover:text-white cursor-pointer hover:shadow-button transition-all duration-300 ease"
+                id="button">Convert</button>
+        </form>
+        <p id="massage"></p>
+    </div>
+    <script src="codes.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

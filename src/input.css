@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+--shadow-card:rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+--shadow-button: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+--color-card: rgba(233, 227, 223, 0.6)
+}
